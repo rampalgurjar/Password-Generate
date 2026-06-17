@@ -1,4 +1,4 @@
-# 🔐 Password Generator (Python Project)
+# 🔐 Password Generator (Python Project) 
 
 This is a simple and secure Password Generator built using Python. 
 The program allows users to generate strong random passwords based on their preferences.
